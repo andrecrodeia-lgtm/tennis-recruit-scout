@@ -8,6 +8,7 @@ from typing import Any
 import streamlit as st
 
 from team_comparison import render_team_comparison_page
+from scouting_page import render_scouting_page
 from team_library import LIBRARY_PATH, load_team_library_with_status
 
 st.set_page_config(page_title="My College Tennis App", layout="wide")
@@ -44,11 +45,28 @@ def _build_gemini_client(api_key: str) -> Any:
         return None
 
 
+def _call_scouting_page(client: Any, model_name: str) -> None:
+    sig = inspect.signature(render_scouting_page)
+    params = sig.parameters
+    if not params:
+        render_scouting_page()
+        return
+
+    kwargs: dict[str, Any] = {}
+    if "client" in params:
+        kwargs["client"] = client
+    if "model_name" in params:
+        kwargs["model_name"] = model_name
+    elif "model" in params:
+        kwargs["model"] = model_name
+    render_scouting_page(**kwargs)
+
+
 with st.sidebar:
     st.header("Navigation")
     page = st.radio(
         "Page",
-        ["Team Comparison", "Library Overview"],
+        ["Team Comparison", "Scouting", "Library Overview"],
         index=0,
         key="nav_page",
     )
@@ -60,6 +78,10 @@ with st.sidebar:
 
 if page == "Team Comparison":
     render_team_comparison_page(client=client, model_name=model_name)
+    st.stop()
+
+if page == "Scouting":
+    _call_scouting_page(client=client, model_name=model_name)
     st.stop()
 
 st.title("My College Tennis App")
