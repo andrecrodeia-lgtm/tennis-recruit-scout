@@ -1,13 +1,48 @@
+from __future__ import annotations
+
+import inspect
 import json
 import os
-from pathlib import Path
+from typing import Any
 
 import streamlit as st
-from google import genai
 
-from team_comparison import load_team_library, render_team_comparison_page
+from team_comparison import render_team_comparison_page
+from team_library import LIBRARY_PATH, load_team_library_with_status
 
 st.set_page_config(page_title="My College Tennis App", layout="wide")
+
+
+def _show_dataframe(df: Any, key: str) -> None:
+    sig = inspect.signature(st.dataframe)
+    kwargs: dict[str, Any] = {"hide_index": True, "key": key}
+    if "width" in sig.parameters:
+        kwargs["width"] = "stretch"
+    else:
+        kwargs["use_container_width"] = True
+    st.dataframe(df, **kwargs)
+
+
+def _get_gemini_api_key() -> str:
+    try:
+        secret_val = st.secrets.get("GEMINI_API_KEY", "")
+        if secret_val:
+            return str(secret_val).strip()
+    except Exception:
+        pass
+    return os.getenv("GEMINI_API_KEY", "").strip()
+
+
+def _build_gemini_client(api_key: str) -> Any:
+    if not api_key:
+        return None
+    try:
+        from google import genai
+
+        return genai.Client(api_key=api_key)
+    except Exception:
+        return None
+
 
 with st.sidebar:
     st.header("Navigation")
@@ -20,33 +55,36 @@ with st.sidebar:
 
     st.divider()
     st.subheader("Engine Settings")
-    model_name = st.text_input("Gemini Model", value="gemini-3.5-flash-lite")
-    api_key = os.getenv("GEMINI_API_KEY", "")
-    _ = genai.Client(api_key=api_key) if api_key else None
+    model_name = st.text_input("Gemini Model", value="gemini-3.5-flash-lite", key="gemini_model")
+    client = _build_gemini_client(_get_gemini_api_key())
 
 if page == "Team Comparison":
-    render_team_comparison_page()
+    render_team_comparison_page(client=client, model_name=model_name)
     st.stop()
 
-# Fallback / Library Overview
 st.title("My College Tennis App")
-st.caption("Roster library viewer.")
+st.caption("Roster library viewer and JSON export.")
 
-lib = load_team_library()
-if not lib:
-    st.info("Add teams to `team_library.json` to view rosters.")
+loaded = load_team_library_with_status(LIBRARY_PATH)
+if loaded.error:
+    st.warning(loaded.error)
     st.stop()
 
-team_key = st.selectbox("Select Team", sorted(lib.keys()))
-team = lib.get(team_key, {})
-st.caption(f"As of: {team.get('last_updated') or '—'}")
-st.dataframe(team.get("players") or [], use_container_width=True)
+lib = loaded.data
+team_keys = sorted(lib.keys())
+selected_team = st.selectbox("Select Team", team_keys, key="lib_team_select")
+team_obj = lib.get(selected_team, {})
 
-lib_path = Path("team_library.json")
-if lib_path.exists():
-    st.download_button(
-        "Download team_library.json",
-        data=json.dumps(lib, indent=2),
-        file_name="team_library.json",
-        mime="application/json",
-    )
+st.caption(
+    f"As of: {team_obj.get('last_updated') or '—'}  |  "
+    f"Team WTN: {team_obj.get('team_wtn') or '—'}  |  "
+    f"Teams in library: {len(team_keys)}"
+)
+_show_dataframe(team_obj.get("players") or [], key=f"lib_df_{selected_team}")
+
+st.download_button(
+    "Download team_library.json",
+    data=json.dumps(lib, indent=2, ensure_ascii=False),
+    file_name="team_library.json",
+    mime="application/json",
+)
