@@ -6,14 +6,14 @@
     "power_6": 66.7,
     "last_updated": "2026-12-29",
     "players": [
-      {"Name": "Tauras Mickus", "Singles UTR": 11.48, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "LT"},
-      {"Name": "Ko Nagashima", "Singles UTR": 11.33, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "JP"},
-      {"Name": "Nate Roberman", "Singles UTR": 11.31, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Adavait Mahesh Mantri", "Singles UTR": 11.3, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "SG"},
-      {"Name": "Vincenzo Marchese", "Singles UTR": 10.66, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Benjamin Wrann", "Singles UTR": 10.59, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
-      {"Name": "Asaf Schwartz", "Singles UTR": 10.32, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IL"},
-      {"Name": "Matias Neira", "Singles UTR": 9.33, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "EC"}
+      {"Name": "Tauras Mickus", "Singles WTN": null, "Singles UTR": 11.48, "CC Score": 5.69, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "LT"},
+      {"Name": "Ko Nagashima", "Singles WTN": null, "Singles UTR": 11.33, "CC Score": 5.47, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "JP"},
+      {"Name": "Nate Roberman", "Singles WTN": null, "Singles UTR": 11.31, "CC Score": 5.44, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Adavait Mahesh Mantri", "Singles WTN": null, "Singles UTR": 11.3, "CC Score": 5.43, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "SG"},
+      {"Name": "Vincenzo Marchese", "Singles WTN": null, "Singles UTR": 10.66, "CC Score": 4.51, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Benjamin Wrann", "Singles WTN": null, "Singles UTR": 10.59, "CC Score": 4.41, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
+      {"Name": "Asaf Schwartz", "Singles WTN": null, "Singles UTR": 10.32, "CC Score": 4.03, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "IL"},
+      {"Name": "Matias Neira", "Singles WTN": null, "Singles UTR": 9.33, "CC Score": 2.61, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "EC"}
     ]
   },
   "NJIT (M)": {
@@ -23,15 +23,15 @@
     "power_6": 73.84,
     "last_updated": "2026-12-29",
     "players": [
-      {"Name": "Arijan Kaliterna", "Singles UTR": 12.71, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "FR"},
-      {"Name": "Riccardo Campagnola", "Singles UTR": 12.54, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IT"},
-      {"Name": "Erasyl Bakhtiyar", "Singles UTR": 12.44, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "KZ"},
-      {"Name": "Soma Fukuhara", "Singles UTR": 12.22, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "JP"},
-      {"Name": "Francisco Guimarães", "Singles UTR": 12.06, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "PT"},
-      {"Name": "Maxime Hankins", "Singles UTR": 11.84, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "FR"},
-      {"Name": "Parv Patel", "Singles UTR": 11.54, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IN"},
-      {"Name": "Severin Risan", "Singles UTR": 11.51, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "NO"},
-      {"Name": "Juan Diego Argenal", "Singles UTR": null, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GT"}
+      {"Name": "Arijan Kaliterna", "Singles WTN": null, "Singles UTR": 12.71, "CC Score": 7.44, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "FR"},
+      {"Name": "Riccardo Campagnola", "Singles WTN": null, "Singles UTR": 12.54, "CC Score": 7.2, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "IT"},
+      {"Name": "Erasyl Bakhtiyar", "Singles WTN": null, "Singles UTR": 12.44, "CC Score": 7.06, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "KZ"},
+      {"Name": "Soma Fukuhara", "Singles WTN": null, "Singles UTR": 12.22, "CC Score": 6.74, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "JP"},
+      {"Name": "Francisco Guimarães", "Singles WTN": null, "Singles UTR": 12.06, "CC Score": 6.51, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "PT"},
+      {"Name": "Maxime Hankins", "Singles WTN": null, "Singles UTR": 11.84, "CC Score": 6.2, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "FR"},
+      {"Name": "Parv Patel", "Singles WTN": null, "Singles UTR": 11.54, "CC Score": 5.77, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "IN"},
+      {"Name": "Severin Risan", "Singles WTN": null, "Singles UTR": 11.51, "CC Score": 5.73, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "NO"},
+      {"Name": "Juan Diego Argenal", "Singles WTN": null, "Singles UTR": null, "CC Score": null, "Score Basis": "NPC", "Class": "", "Hand": "", "Active": true, "Nationality": "GT"}
     ]
   },
   "STAC (M)": {
@@ -41,15 +41,15 @@
     "power_6": 67.6,
     "last_updated": "2026-12-29",
     "players": [
-      {"Name": "Henry Ronnberg", "Singles UTR": 11.9, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "SE"},
-      {"Name": "Theo Renoux", "Singles UTR": 11.69, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "FR"},
-      {"Name": "Felix Littlejohn", "Singles UTR": 11.46, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "AU"},
-      {"Name": "Nagamitsu Kuroda", "Singles UTR": 11.11, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "JP"},
-      {"Name": "Noel Schöne", "Singles UTR": 10.86, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "DE"},
-      {"Name": "Nathan Yacar", "Singles UTR": 10.57, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "AR"},
-      {"Name": "Victor Tauson", "Singles UTR": 10.53, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "BE"},
-      {"Name": "Marc Sonderegger", "Singles UTR": 10.01, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CH"},
-      {"Name": "Mirco Koledin", "Singles UTR": 9.48, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "MK"}
+      {"Name": "Henry Ronnberg", "Singles WTN": null, "Singles UTR": 11.9, "CC Score": 6.29, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "SE"},
+      {"Name": "Theo Renoux", "Singles WTN": null, "Singles UTR": 11.69, "CC Score": 5.99, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "FR"},
+      {"Name": "Felix Littlejohn", "Singles WTN": null, "Singles UTR": 11.46, "CC Score": 5.66, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "AU"},
+      {"Name": "Nagamitsu Kuroda", "Singles WTN": null, "Singles UTR": 11.11, "CC Score": 5.16, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "JP"},
+      {"Name": "Noel Schöne", "Singles WTN": null, "Singles UTR": 10.86, "CC Score": 4.8, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "DE"},
+      {"Name": "Nathan Yacar", "Singles WTN": null, "Singles UTR": 10.57, "CC Score": 4.39, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "AR"},
+      {"Name": "Victor Tauson", "Singles WTN": null, "Singles UTR": 10.53, "CC Score": 4.33, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "BE"},
+      {"Name": "Marc Sonderegger", "Singles WTN": null, "Singles UTR": 10.01, "CC Score": 3.59, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "CH"},
+      {"Name": "Mirco Koledin", "Singles WTN": null, "Singles UTR": 9.48, "CC Score": 2.83, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "MK"}
     ]
   },
   "Temple (M)": {
@@ -59,15 +59,15 @@
     "power_6": 71.31,
     "last_updated": "2026-12-29",
     "players": [
-      {"Name": "Doruk Calikoglu", "Singles UTR": 12.26, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "TR"},
-      {"Name": "Julian Forer", "Singles UTR": 12.24, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "DE"},
-      {"Name": "Aayush Bhat", "Singles UTR": 11.98, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IN"},
-      {"Name": "Oliver Moisés Aguilar", "Singles UTR": 11.66, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "João Carqueija", "Singles UTR": 11.65, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "BR"},
-      {"Name": "Adrien Ducruet", "Singles UTR": 11.48, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "FR"},
-      {"Name": "Maj Najvirt Kolaric", "Singles UTR": 11.37, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "SI"},
-      {"Name": "Matteo Crespi", "Singles UTR": 11.28, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IT"},
-      {"Name": "Harshith Reddy Pennabadi", "Singles UTR": 9.49, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IN"}
+      {"Name": "Doruk Calikoglu", "Singles WTN": null, "Singles UTR": 12.26, "CC Score": 6.8, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "TR"},
+      {"Name": "Julian Forer", "Singles WTN": null, "Singles UTR": 12.24, "CC Score": 6.77, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "DE"},
+      {"Name": "Aayush Bhat", "Singles WTN": null, "Singles UTR": 11.98, "CC Score": 6.4, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "IN"},
+      {"Name": "Oliver Moisés Aguilar", "Singles WTN": null, "Singles UTR": 11.66, "CC Score": 5.94, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "João Carqueija", "Singles WTN": null, "Singles UTR": 11.65, "CC Score": 5.93, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "BR"},
+      {"Name": "Adrien Ducruet", "Singles WTN": null, "Singles UTR": 11.48, "CC Score": 5.69, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "FR"},
+      {"Name": "Maj Najvirt Kolaric", "Singles WTN": null, "Singles UTR": 11.37, "CC Score": 5.53, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "SI"},
+      {"Name": "Matteo Crespi", "Singles WTN": null, "Singles UTR": 11.28, "CC Score": 5.4, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "IT"},
+      {"Name": "Harshith Reddy Pennabadi", "Singles WTN": null, "Singles UTR": 9.49, "CC Score": 2.84, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "IN"}
     ]
   },
   "Lafayette (M)": {
@@ -77,15 +77,15 @@
     "power_6": 64.74,
     "last_updated": "2026-12-29",
     "players": [
-      {"Name": "Ricardo Espaillat", "Singles UTR": 11.27, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Tomas Grygalis", "Singles UTR": 10.91, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Derrin Lerner", "Singles UTR": 10.85, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Piotr Kowalik", "Singles UTR": 10.76, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "PL"},
-      {"Name": "Andreas Foong", "Singles UTR": 10.73, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
-      {"Name": "John Dickens", "Singles UTR": 10.19, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Aidan Mahaffey", "Singles UTR": 9.71, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Tyler Mahaffey", "Singles UTR": 9.5, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Owen Studdiford", "Singles UTR": 8.78, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
+      {"Name": "Ricardo Espaillat", "Singles WTN": null, "Singles UTR": 11.27, "CC Score": 5.39, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Tomas Grygalis", "Singles WTN": null, "Singles UTR": 10.91, "CC Score": 4.87, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Derrin Lerner", "Singles WTN": null, "Singles UTR": 10.85, "CC Score": 4.79, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Piotr Kowalik", "Singles WTN": null, "Singles UTR": 10.76, "CC Score": 4.66, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "PL"},
+      {"Name": "Andreas Foong", "Singles WTN": null, "Singles UTR": 10.73, "CC Score": 4.61, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "John Dickens", "Singles WTN": null, "Singles UTR": 10.19, "CC Score": 3.84, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Aidan Mahaffey", "Singles WTN": null, "Singles UTR": 9.71, "CC Score": 3.16, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Tyler Mahaffey", "Singles WTN": null, "Singles UTR": 9.5, "CC Score": 2.86, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Owen Studdiford", "Singles WTN": null, "Singles UTR": 8.78, "CC Score": 1.83, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
     ]
   },
   "Lehigh (M)": {
@@ -95,15 +95,15 @@
     "power_6": 69.78,
     "last_updated": "2026-12-29",
     "players": [
-      {"Name": "Alex Van Lumich", "Singles UTR": 12.41, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
-      {"Name": "Aleksandar Daskalovic", "Singles UTR": 11.79, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "RS"},
-      {"Name": "Kosei Ogata", "Singles UTR": 11.68, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "JP"},
-      {"Name": "Benedict Horn-Bourque", "Singles UTR": 11.45, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
-      {"Name": "Ofer Hacohen", "Singles UTR": 11.23, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IL"},
-      {"Name": "Patrick Mihai", "Singles UTR": 11.19, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "RO"},
-      {"Name": "Henry Stoller", "Singles UTR": 11.18, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Thomas Raney", "Singles UTR": 10.57, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Julian Winter", "Singles UTR": 10.51, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "DE"}
+      {"Name": "Alex Van Lumich", "Singles WTN": null, "Singles UTR": 12.41, "CC Score": 7.01, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
+      {"Name": "Aleksandar Daskalovic", "Singles WTN": null, "Singles UTR": 11.79, "CC Score": 6.13, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "RS"},
+      {"Name": "Kosei Ogata", "Singles WTN": null, "Singles UTR": 11.68, "CC Score": 5.97, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "JP"},
+      {"Name": "Benedict Horn-Bourque", "Singles WTN": null, "Singles UTR": 11.45, "CC Score": 5.64, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Ofer Hacohen", "Singles WTN": null, "Singles UTR": 11.23, "CC Score": 5.33, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "IL"},
+      {"Name": "Patrick Mihai", "Singles WTN": null, "Singles UTR": 11.19, "CC Score": 5.27, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "RO"},
+      {"Name": "Henry Stoller", "Singles WTN": null, "Singles UTR": 11.18, "CC Score": 5.26, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Thomas Raney", "Singles WTN": null, "Singles UTR": 10.57, "CC Score": 4.39, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Julian Winter", "Singles WTN": null, "Singles UTR": 10.51, "CC Score": 4.3, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "DE"}
     ]
   },
   "Monmouth (M)": {
@@ -113,14 +113,14 @@
     "power_6": 69.88,
     "last_updated": "2026-12-29",
     "players": [
-      {"Name": "Oleksandr Vysochenko", "Singles UTR": 12.28, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Santiago Ledesma", "Singles UTR": 11.94, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
-      {"Name": "Luka Sauer Jimenez", "Singles UTR": 11.65, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
-      {"Name": "Eñaut Garcia Beitia", "Singles UTR": 11.36, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
-      {"Name": "Axel Engström", "Singles UTR": 11.36, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "SE"},
-      {"Name": "Otakar Ungerman", "Singles UTR": 11.26, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CZ"},
-      {"Name": "Aidan Miller", "Singles UTR": 10.9, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "James Anzalone", "Singles UTR": 10.3, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
+      {"Name": "Oleksandr Vysochenko", "Singles WTN": null, "Singles UTR": 12.28, "CC Score": 6.83, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Santiago Ledesma", "Singles WTN": null, "Singles UTR": 11.94, "CC Score": 6.34, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Luka Sauer Jimenez", "Singles WTN": null, "Singles UTR": 11.65, "CC Score": 5.93, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Eñaut Garcia Beitia", "Singles WTN": null, "Singles UTR": 11.36, "CC Score": 5.51, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
+      {"Name": "Axel Engström", "Singles WTN": null, "Singles UTR": 11.36, "CC Score": 5.51, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "SE"},
+      {"Name": "Otakar Ungerman", "Singles WTN": null, "Singles UTR": 11.26, "CC Score": 5.37, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "CZ"},
+      {"Name": "Aidan Miller", "Singles WTN": null, "Singles UTR": 10.9, "CC Score": 4.86, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "James Anzalone", "Singles WTN": null, "Singles UTR": 10.3, "CC Score": 4.0, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
     ]
   },
   "St. Bonaventure (M)": {
@@ -130,15 +130,15 @@
     "power_6": 63.11,
     "last_updated": "2026-12-29",
     "players": [
-      {"Name": "Davis Matney", "Singles UTR": 11.72, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Chase Cahill-Welsh", "Singles UTR": 10.59, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Dilraj Dhillon", "Singles UTR": 10.46, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
-      {"Name": "Vicente Paniagua", "Singles UTR": 10.34, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "BO"},
-      {"Name": "Salvador Rallin", "Singles UTR": 10.0, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
-      {"Name": "Benediktas Verkovskis", "Singles UTR": 9.98, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "LT"},
-      {"Name": "Daniel Strandberg", "Singles UTR": 8.68, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Luke Ollivierre", "Singles UTR": 8.18, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
-      {"Name": "Jonah Lowe", "Singles UTR": 4.55, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
+      {"Name": "Davis Matney", "Singles WTN": null, "Singles UTR": 11.72, "CC Score": 6.03, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Chase Cahill-Welsh", "Singles WTN": null, "Singles UTR": 10.59, "CC Score": 4.41, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Dilraj Dhillon", "Singles WTN": null, "Singles UTR": 10.46, "CC Score": 4.23, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Vicente Paniagua", "Singles WTN": null, "Singles UTR": 10.34, "CC Score": 4.06, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "BO"},
+      {"Name": "Salvador Rallin", "Singles WTN": null, "Singles UTR": 10.0, "CC Score": 3.57, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
+      {"Name": "Benediktas Verkovskis", "Singles WTN": null, "Singles UTR": 9.98, "CC Score": 3.54, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "LT"},
+      {"Name": "Daniel Strandberg", "Singles WTN": null, "Singles UTR": 8.68, "CC Score": 1.69, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Luke Ollivierre", "Singles WTN": null, "Singles UTR": 8.18, "CC Score": 0.97, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Jonah Lowe", "Singles WTN": null, "Singles UTR": 4.55, "CC Score": 0.0, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
     ]
   },
   "Delaware (M)": {
@@ -148,15 +148,15 @@
     "power_6": 73.31,
     "last_updated": "2026-12-29",
     "players": [
-      {"Name": "Adam Bojkovic", "Singles UTR": 12.61, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Federico Garbero", "Singles UTR": 12.45, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IT"},
-      {"Name": "Luke Tollenaar", "Singles UTR": 12.38, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "NL"},
-      {"Name": "Pere Prat Turró", "Singles UTR": 12.15, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
-      {"Name": "Mason Robins", "Singles UTR": 11.99, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Matteus Froberg Dahlin", "Singles UTR": 11.7, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "SE"},
-      {"Name": "John Gentek", "Singles UTR": 11.64, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "James Sclater", "Singles UTR": 11.18, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
-      {"Name": "Mario Beckles", "Singles UTR": 10.19, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
+      {"Name": "Adam Bojkovic", "Singles WTN": null, "Singles UTR": 12.61, "CC Score": 7.3, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Federico Garbero", "Singles WTN": null, "Singles UTR": 12.45, "CC Score": 7.07, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "IT"},
+      {"Name": "Luke Tollenaar", "Singles WTN": null, "Singles UTR": 12.38, "CC Score": 6.97, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "NL"},
+      {"Name": "Pere Prat Turró", "Singles WTN": null, "Singles UTR": 12.15, "CC Score": 6.64, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
+      {"Name": "Mason Robins", "Singles WTN": null, "Singles UTR": 11.99, "CC Score": 6.41, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Matteus Froberg Dahlin", "Singles WTN": null, "Singles UTR": 11.7, "CC Score": 6.0, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "SE"},
+      {"Name": "John Gentek", "Singles WTN": null, "Singles UTR": 11.64, "CC Score": 5.91, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "James Sclater", "Singles WTN": null, "Singles UTR": 11.18, "CC Score": 5.26, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
+      {"Name": "Mario Beckles", "Singles WTN": null, "Singles UTR": 10.19, "CC Score": 3.84, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
     ]
   },
   "Army West Point (M)": {
@@ -166,15 +166,15 @@
     "power_6": 70.32,
     "last_updated": "2026-12-29",
     "players": [
-      {"Name": "Jackson Armistead", "Singles UTR": 12.19, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Jimin Jung", "Singles UTR": 11.9, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Alan Ton", "Singles UTR": 11.81, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Matias Feoli", "Singles UTR": 11.78, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Rudy Mazzola", "Singles UTR": 11.47, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Tucker Culpepper", "Singles UTR": 11.16, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Davis McDonald", "Singles UTR": 11.14, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Jackson Hinderberger", "Singles UTR": 11.1, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Grady Callahan", "Singles UTR": 10.77, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
+      {"Name": "Jackson Armistead", "Singles WTN": null, "Singles UTR": 12.19, "CC Score": 6.7, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Jimin Jung", "Singles WTN": null, "Singles UTR": 11.9, "CC Score": 6.29, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Alan Ton", "Singles WTN": null, "Singles UTR": 11.81, "CC Score": 6.16, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Matias Feoli", "Singles WTN": null, "Singles UTR": 11.78, "CC Score": 6.11, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Rudy Mazzola", "Singles WTN": null, "Singles UTR": 11.47, "CC Score": 5.67, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Tucker Culpepper", "Singles WTN": null, "Singles UTR": 11.16, "CC Score": 5.23, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Davis McDonald", "Singles WTN": null, "Singles UTR": 11.14, "CC Score": 5.2, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Jackson Hinderberger", "Singles WTN": null, "Singles UTR": 11.1, "CC Score": 5.14, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Grady Callahan", "Singles WTN": null, "Singles UTR": 10.77, "CC Score": 4.67, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
     ]
   },
   "Chicago State (M)": {
@@ -184,13 +184,13 @@
     "power_6": 63.73,
     "last_updated": "2026-12-29",
     "players": [
-      {"Name": "Yurii Hoida", "Singles UTR": 11.25, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "UA"},
-      {"Name": "Cesar Coloma", "Singles UTR": 11.08, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "PE"},
-      {"Name": "Joao Teixeira", "Singles UTR": 10.67, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "PT"},
-      {"Name": "Stefan Djokovic", "Singles UTR": 10.58, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "RS"},
-      {"Name": "Esi Molefe", "Singles UTR": 10.27, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "BW"},
-      {"Name": "Shang-En Kao", "Singles UTR": 9.85, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "TW"},
-      {"Name": "Justin Atkins", "Singles UTR": 8.73, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "JM"}
+      {"Name": "Yurii Hoida", "Singles WTN": null, "Singles UTR": 11.25, "CC Score": 5.36, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "UA"},
+      {"Name": "Cesar Coloma", "Singles WTN": null, "Singles UTR": 11.08, "CC Score": 5.11, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "PE"},
+      {"Name": "Joao Teixeira", "Singles WTN": null, "Singles UTR": 10.67, "CC Score": 4.53, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "PT"},
+      {"Name": "Stefan Djokovic", "Singles WTN": null, "Singles UTR": 10.58, "CC Score": 4.4, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "RS"},
+      {"Name": "Esi Molefe", "Singles WTN": null, "Singles UTR": 10.27, "CC Score": 3.96, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "BW"},
+      {"Name": "Shang-En Kao", "Singles WTN": null, "Singles UTR": 9.85, "CC Score": 3.36, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "TW"},
+      {"Name": "Justin Atkins", "Singles WTN": null, "Singles UTR": 8.73, "CC Score": 1.76, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "JM"}
     ]
   },
   "St. John's (M)": {
@@ -200,15 +200,15 @@
     "power_6": 76.23,
     "last_updated": "2026-12-29",
     "players": [
-      {"Name": "Semen Aginskiy", "Singles UTR": 13.15, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "UA"},
-      {"Name": "Adam Kresina", "Singles UTR": 12.89, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CZ"},
-      {"Name": "Radomir Tomic", "Singles UTR": 12.87, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "BA"},
-      {"Name": "Maksym Kalabishka", "Singles UTR": 12.57, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "UA"},
-      {"Name": "Sergej Zivkovic", "Singles UTR": 12.41, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "RS"},
-      {"Name": "Taichi Wakamatsu", "Singles UTR": 12.31, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "JP"},
-      {"Name": "Venedikt Tsirikidze", "Singles UTR": 12.09, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GE"},
-      {"Name": "Marek Nano", "Singles UTR": 12.03, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "SK"},
-      {"Name": "Mats Pottbecker", "Singles UTR": 11.94, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "DE"}
+      {"Name": "Semen Aginskiy", "Singles WTN": null, "Singles UTR": 13.15, "CC Score": 8.07, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "UA"},
+      {"Name": "Adam Kresina", "Singles WTN": null, "Singles UTR": 12.89, "CC Score": 7.7, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "CZ"},
+      {"Name": "Radomir Tomic", "Singles WTN": null, "Singles UTR": 12.87, "CC Score": 7.67, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "BA"},
+      {"Name": "Maksym Kalabishka", "Singles WTN": null, "Singles UTR": 12.57, "CC Score": 7.24, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "UA"},
+      {"Name": "Sergej Zivkovic", "Singles WTN": null, "Singles UTR": 12.41, "CC Score": 7.01, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "RS"},
+      {"Name": "Taichi Wakamatsu", "Singles WTN": null, "Singles UTR": 12.31, "CC Score": 6.87, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "JP"},
+      {"Name": "Venedikt Tsirikidze", "Singles WTN": null, "Singles UTR": 12.09, "CC Score": 6.56, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "GE"},
+      {"Name": "Marek Nano", "Singles WTN": null, "Singles UTR": 12.03, "CC Score": 6.47, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "SK"},
+      {"Name": "Mats Pottbecker", "Singles WTN": null, "Singles UTR": 11.94, "CC Score": 6.34, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "DE"}
     ]
   },
   "Le Moyne (M)": {
@@ -218,15 +218,15 @@
     "power_6": 66.76,
     "last_updated": "2026-12-29",
     "players": [
-      {"Name": "Emmanuel Cottle", "Singles UTR": 11.65, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
-      {"Name": "Carlo Zucchini Solimei", "Singles UTR": 11.4, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IT"},
-      {"Name": "Luke Hoyland", "Singles UTR": 11.02, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
-      {"Name": "Callum Matthew", "Singles UTR": 10.99, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
-      {"Name": "Gabriel Segubiense", "Singles UTR": 10.96, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Lorenzo Bortolaso", "Singles UTR": 10.72, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IT"},
-      {"Name": "Navya Verma", "Singles UTR": 10.66, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IN"},
-      {"Name": "Justin Barrett", "Singles UTR": 10.5, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Yegor Boyev", "Singles UTR": 9.88, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GB"}
+      {"Name": "Emmanuel Cottle", "Singles WTN": null, "Singles UTR": 11.65, "CC Score": 5.93, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Carlo Zucchini Solimei", "Singles WTN": null, "Singles UTR": 11.4, "CC Score": 5.57, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "IT"},
+      {"Name": "Luke Hoyland", "Singles WTN": null, "Singles UTR": 11.02, "CC Score": 5.03, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
+      {"Name": "Callum Matthew", "Singles WTN": null, "Singles UTR": 10.99, "CC Score": 4.99, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
+      {"Name": "Gabriel Segubiense", "Singles WTN": null, "Singles UTR": 10.96, "CC Score": 4.94, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Lorenzo Bortolaso", "Singles WTN": null, "Singles UTR": 10.72, "CC Score": 4.6, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "IT"},
+      {"Name": "Navya Verma", "Singles WTN": null, "Singles UTR": 10.66, "CC Score": 4.51, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "IN"},
+      {"Name": "Justin Barrett", "Singles WTN": null, "Singles UTR": 10.5, "CC Score": 4.29, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Yegor Boyev", "Singles WTN": null, "Singles UTR": 9.88, "CC Score": 3.4, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "GB"}
     ]
   },
   "Mercyhurst (M)": {
@@ -236,15 +236,15 @@
     "power_6": 64.15,
     "last_updated": "2026-12-29",
     "players": [
-      {"Name": "Danylo Rekun", "Singles UTR": 11.68, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "UA"},
-      {"Name": "Nikola Radisic", "Singles UTR": 11.4, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "RS"},
-      {"Name": "Petar Belosovich", "Singles UTR": 11.38, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "RS"},
-      {"Name": "Reece Dennis", "Singles UTR": 10.62, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
-      {"Name": "Mykhailo Polishchuk", "Singles UTR": 10.3, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "UA"},
-      {"Name": "David Mengher", "Singles UTR": 10.29, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
-      {"Name": "Julius Damaske", "Singles UTR": 10.14, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "DE"},
-      {"Name": "Francisco Javier Sanchez Sanchez", "Singles UTR": 9.78, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
-      {"Name": "Kirin Do", "Singles UTR": 5.87, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
+      {"Name": "Danylo Rekun", "Singles WTN": null, "Singles UTR": 11.68, "CC Score": 5.97, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "UA"},
+      {"Name": "Nikola Radisic", "Singles WTN": null, "Singles UTR": 11.4, "CC Score": 5.57, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "RS"},
+      {"Name": "Petar Belosovich", "Singles WTN": null, "Singles UTR": 11.38, "CC Score": 5.54, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "RS"},
+      {"Name": "Reece Dennis", "Singles WTN": null, "Singles UTR": 10.62, "CC Score": 4.46, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
+      {"Name": "Mykhailo Polishchuk", "Singles WTN": null, "Singles UTR": 10.3, "CC Score": 4.0, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "UA"},
+      {"Name": "David Mengher", "Singles WTN": null, "Singles UTR": 10.29, "CC Score": 3.99, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Julius Damaske", "Singles WTN": null, "Singles UTR": 10.14, "CC Score": 3.77, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "DE"},
+      {"Name": "Francisco Javier Sanchez Sanchez", "Singles WTN": null, "Singles UTR": 9.78, "CC Score": 3.26, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
+      {"Name": "Kirin Do", "Singles WTN": null, "Singles UTR": 5.87, "CC Score": 0.0, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
     ]
   },
   "Binghamton (M)": {
@@ -254,14 +254,15 @@
     "power_6": 67.2,
     "last_updated": "2026-12-29",
     "players": [
-      {"Name": "Filipe Costa", "Singles UTR": 11.81, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "BR"},
-      {"Name": "Andre Ajed", "Singles UTR": 11.44, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Zihe Liao", "Singles UTR": 11.28, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "PT"},
-      {"Name": "Radu Valentin Filipache", "Singles UTR": 11.06, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "RO"},
-      {"Name": "Milan Icboyun", "Singles UTR": 10.96, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "FR"},
-      {"Name": "Ioannis Sakkas", "Singles UTR": 10.63, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GR"},
-      {"Name": "Shashank Pennabadi", "Singles UTR": 10.31, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Vonn Dudek", "Singles UTR": 10.02, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
+      {"Name": "Filipe Costa", "Singles WTN": null, "Singles UTR": 11.81, "CC Score": 6.16, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "BR"},
+      {"Name": "Andre Ajed", "Singles WTN": null, "Singles UTR": 11.44, "CC Score": 5.63, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Zihe Liao", "Singles WTN": null, "Singles UTR": 11.28, "CC Score": 5.4, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "PT"},
+      {"Name": "Radu Valentin Filipache", "Singles WTN": null, "Singles UTR": 11.06, "CC Score": 5.09, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "RO"},
+      {"Name": "Milan Icboyun", "Singles WTN": null, "Singles UTR": 10.96, "CC Score": 4.94, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "FR"},
+      {"Name": "Ioannis Sakkas", "Singles WTN": null, "Singles UTR": 10.63, "CC Score": 4.47, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "GR"},
+      {"Name": "Shashank Pennabadi", "Singles WTN": null, "Singles UTR": 10.31, "CC Score": 4.01, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Vonn Dudek", "Singles WTN": null, "Singles UTR": 10.02, "CC Score": 3.6, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Dylan Green", "Singles WTN": null, "Singles UTR": null, "CC Score": null, "Score Basis": "NPC", "Class": "", "Hand": "", "Active": true, "Nationality": ""}
     ]
   },
   "Stonehill (M)": {
@@ -271,15 +272,15 @@
     "power_6": 66.85,
     "last_updated": "2026-12-29",
     "players": [
-      {"Name": "Alessandro Munoz", "Singles UTR": 11.5, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Benjamin Beaudry", "Singles UTR": 11.39, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
-      {"Name": "Guillermo Bennaton", "Singles UTR": 11.21, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "HN"},
-      {"Name": "Hector Cebrian", "Singles UTR": 10.95, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
-      {"Name": "Nicolas Arredondo", "Singles UTR": 10.89, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
-      {"Name": "Hayden Grech", "Singles UTR": 10.88, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
-      {"Name": "João Ogando Monteiro Machado", "Singles UTR": 10.49, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "BR"},
-      {"Name": "Guillem Davasse Vidal", "Singles UTR": 10.26, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
-      {"Name": "Jacob Andreas Borch-Nielsen", "Singles UTR": 9.83, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "NO"}
+      {"Name": "Alessandro Munoz", "Singles WTN": null, "Singles UTR": 11.5, "CC Score": 5.71, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Benjamin Beaudry", "Singles WTN": null, "Singles UTR": 11.39, "CC Score": 5.56, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Guillermo Bennaton", "Singles WTN": null, "Singles UTR": 11.21, "CC Score": 5.3, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "HN"},
+      {"Name": "Hector Cebrian", "Singles WTN": null, "Singles UTR": 10.95, "CC Score": 4.93, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
+      {"Name": "Nicolas Arredondo", "Singles WTN": null, "Singles UTR": 10.89, "CC Score": 4.84, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Hayden Grech", "Singles WTN": null, "Singles UTR": 10.88, "CC Score": 4.83, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "João Ogando Monteiro Machado", "Singles WTN": null, "Singles UTR": 10.49, "CC Score": 4.27, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "BR"},
+      {"Name": "Guillem Davasse Vidal", "Singles WTN": null, "Singles UTR": 10.26, "CC Score": 3.94, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
+      {"Name": "Jacob Andreas Borch-Nielsen", "Singles WTN": null, "Singles UTR": 9.83, "CC Score": 3.33, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "NO"}
     ]
   },
   "Wagner (M)": {
@@ -289,13 +290,13 @@
     "power_6": 69.47,
     "last_updated": "2026-12-29",
     "players": [
-      {"Name": "Lukas Escher", "Singles UTR": 12.01, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "DE"},
-      {"Name": "Tyler Nguyen", "Singles UTR": 11.81, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Eddie Schmidt", "Singles UTR": 11.79, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "DE"},
-      {"Name": "Nicola Bottelberghs", "Singles UTR": 11.5, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "BE"},
-      {"Name": "Joshua Zhao", "Singles UTR": 11.3, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
-      {"Name": "Ryan Szilagy", "Singles UTR": 11.03, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Vibhu Challagundla", "Singles UTR": 10.06, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IN"}
+      {"Name": "Lukas Escher", "Singles WTN": null, "Singles UTR": 12.01, "CC Score": 6.44, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "DE"},
+      {"Name": "Tyler Nguyen", "Singles WTN": null, "Singles UTR": 11.81, "CC Score": 6.16, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Eddie Schmidt", "Singles WTN": null, "Singles UTR": 11.79, "CC Score": 6.13, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "DE"},
+      {"Name": "Nicola Bottelberghs", "Singles WTN": null, "Singles UTR": 11.5, "CC Score": 5.71, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "BE"},
+      {"Name": "Joshua Zhao", "Singles WTN": null, "Singles UTR": 11.3, "CC Score": 5.43, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Ryan Szilagy", "Singles WTN": null, "Singles UTR": 11.03, "CC Score": 5.04, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Vibhu Challagundla", "Singles WTN": null, "Singles UTR": 10.06, "CC Score": 3.66, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "IN"}
     ]
   },
   "LIU (M)": {
@@ -305,19 +306,13 @@
     "power_6": 66.47,
     "last_updated": "2026-12-29",
     "players": [
-      {"Name": "Victor Sjöström", "Singles UTR": 11.51, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "SE"},
-      {"Name": "Diego Santiago", "Singles UTR": 11.36, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
-      {"Name": "Jack Brimm", "Singles UTR": 11.2, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
-      {"Name": "Leonidas Lazarides", "Singles UTR": 11.16, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
-      {"Name": "Ansh Chadha", "Singles UTR": 10.66, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
-      {"Name": "Erwan Colin", "Singles UTR": 10.56, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "FR"},
-      {"Name": "Robert Chen", "Singles UTR": 10.08, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
+      {"Name": "Victor Sjöström", "Singles WTN": null, "Singles UTR": 11.51, "CC Score": 5.73, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "SE"},
+      {"Name": "Diego Santiago", "Singles WTN": null, "Singles UTR": 11.36, "CC Score": 5.51, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
+      {"Name": "Jack Brimm", "Singles WTN": null, "Singles UTR": 11.2, "CC Score": 5.29, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
+      {"Name": "Leonidas Lazarides", "Singles WTN": null, "Singles UTR": 11.16, "CC Score": 5.23, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
+      {"Name": "Ansh Chadha", "Singles WTN": null, "Singles UTR": 10.66, "CC Score": 4.51, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Erwan Colin", "Singles WTN": null, "Singles UTR": 10.56, "CC Score": 4.37, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "FR"},
+      {"Name": "Robert Chen", "Singles WTN": null, "Singles UTR": 10.08, "CC Score": 3.69, "Score Basis": "UTR-only", "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
     ]
   }
 }
-```[cite: 6, 7, 8, 9, 10, 11, 12, 13, 14]
-
-### How to Replace It on GitHub
-1. Open **`[github.com/andrecrodeia-lgtm/tennis-recruit-scout/blob/main/team_library.json](https://github.com/andrecrodeia-lgtm/tennis-recruit-scout/blob/main/team_library.json)`**[cite: 3, 5].
-2. Click the **pencil icon** (Edit file), select all (`Cmd + A`), paste the JSON above, and commit directly to `main`.
-3. In your Streamlit app, open **Team Library** and click **Reload team_library.json from Disk** (or reboot the app from **Manage app** if needed)[cite: 2].
