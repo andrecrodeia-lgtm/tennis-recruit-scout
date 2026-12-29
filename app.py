@@ -11,14 +11,16 @@ from google import genai
 from google.genai import types
 from pydantic import BaseModel, Field
 
+from team_library import render_team_library_tab
+
 st.set_page_config(page_title="AI Tennis Recruit Scout", page_icon="🎾", layout="wide")
 st.title("AI Tennis Recruit Scout")
 st.write(
     "Paste YouTube recruiting links (or raw recruiting emails) to build a filterable board with blunt video scouting, "
-    "player characteristics, WTN-first public lookup, lineup comparison, Coach's Cut timestamps, and PDF/CSV export."
+    "player characteristics, WTN-first public lookup, lineup comparison, opponent team library, Coach's Cut timestamps, and PDF/CSV export."
 )
 
-# --- Regex & Timestamp Helpers ---
+# --- Regex, Number & Timestamp Helpers ---
 YT_ID_RE = re.compile(
     r"(?:youtube\.com/(?:watch\?(?:[^&\s]*&)*v=|shorts/|embed/)|youtu\.be/)([A-Za-z0-9_-]{11})"
 )
@@ -48,6 +50,13 @@ def make_timestamp_link(url: str, seconds: int) -> str:
     vid = extract_video_id(url)
     return f"https://youtu.be/{vid}?t={seconds}s" if vid else url
 
+def safe_float(val) -> float:
+    try:
+        num = float(val)
+        return 0.0 if pd.isna(num) else num
+    except (TypeError, ValueError):
+        return 0.0
+
 def clean_unicode_for_pdf(text: str) -> str:
     replacements = {
         "—": "-",
@@ -66,6 +75,19 @@ def clean_unicode_for_pdf(text: str) -> str:
     for old, new in replacements.items():
         s = s.replace(old, new)
     return s.encode("latin-1", "replace").decode("latin-1")
+
+def wrap_long_tokens(text: str, max_len: int = 45) -> str:
+    """Breaks long strings without spaces (like URLs) so FPDF never overflows."""
+    parts = []
+    for line in str(text or "").splitlines():
+        fixed_words = []
+        for w in line.split(" "):
+            if len(w) > max_len:
+                fixed_words.extend([w[i:i + max_len] for i in range(0, len(w), max_len)])
+            else:
+                fixed_words.append(w)
+        parts.append(" ".join(fixed_words))
+    return "\n".join(parts)
 
 # --- Structured Output Schemas ---
 class KeyMoment(BaseModel):
@@ -169,30 +191,45 @@ class ParsedRoster(BaseModel):
     team_name: str
     players: list[RosterPlayer]
 
-# --- PDF Helper (Minimalist Black & White) ---
+# --- PDF Helper (Cursor-Safe, Minimalist Black & White) ---
+def pdf_write_line(pdf: FPDF, h: float, text: str, usable_w: float) -> None:
+    pdf.set_x(pdf.l_margin)
+    page_before = pdf.page_no()
+    y_before = pdf.get_y()
+    safe = clean_unicode_for_pdf(wrap_long_tokens(text))
+    pdf.multi_cell(usable_w, h, safe if safe.strip() else " ")
+    if pdf.page_no() == page_before and pdf.get_y() <= y_before:
+        pdf.ln(h)
+    pdf.set_x(pdf.l_margin)
+
 def build_board_pdf(rows: list[dict], division_type: str, school_name: str) -> bytes:
     pdf = FPDF()
     pdf.set_auto_page_break(auto=True, margin=12)
     pdf.add_page()
+    usable_w = pdf.w - pdf.l_margin - pdf.r_margin
 
     pdf.set_font("Helvetica", "B", 15)
-    pdf.cell(0, 8, clean_unicode_for_pdf(f"{school_name} - Recruiting Scouting Report"), ln=True)
+    pdf_write_line(pdf, 8, f"{school_name} - Recruiting Scouting Report", usable_w)
     pdf.set_font("Helvetica", "", 9)
     pdf.set_text_color(80, 80, 80)
-    pdf.cell(0, 5, clean_unicode_for_pdf(f"Lens: {division_type}  |  Total Players: {len(rows)}"), ln=True)
+    pdf_write_line(pdf, 5, f"Lens: {division_type}  |  Total Players: {len(rows)}", usable_w)
     pdf.ln(2)
     pdf.set_draw_color(0, 0, 0)
-    pdf.line(10, pdf.get_y(), 200, pdf.get_y())
+    pdf.line(pdf.l_margin, pdf.get_y(), pdf.w - pdf.r_margin, pdf.get_y())
     pdf.ln(3)
 
     for i, r in enumerate(rows, start=1):
         pdf.set_text_color(0, 0, 0)
         pdf.set_font("Helvetica", "B", 11)
-        utr_label = f"{r['UTR']:.2f}" if r["UTR"] > 0 else "N/A"
+        utr_val = safe_float(r.get("UTR"))
+        utr_label = f"{utr_val:.2f}" if utr_val > 0 else "N/A"
         wtn_s = r.get("WTN Singles", "Unknown")
         wtn_d = r.get("WTN Doubles", "Unknown")
-        header = f"{i}. {r['Name']}  |  UTR: {utr_label}  |  WTN S/D: {wtn_s}/{wtn_d}  |  {r['Country']}  |  Class: {r['Grad Year']}  |  Ht: {r['Height']}"
-        pdf.multi_cell(0, 5.5, clean_unicode_for_pdf(header))
+        header = (
+            f"{i}. {r['Name']}  |  UTR: {utr_label}  |  WTN S/D: {wtn_s}/{wtn_d}  |  "
+            f"{r['Country']}  |  Class: {r['Grad Year']}  |  Ht: {r['Height']}"
+        )
+        pdf_write_line(pdf, 5.5, header, usable_w)
 
         pdf.set_font("Helvetica", "I", 8.5)
         pdf.set_text_color(60, 60, 60)
@@ -200,9 +237,9 @@ def build_board_pdf(rows: list[dict], division_type: str, school_name: str) -> b
             f"Video: {r.get('Video Type', 'N/A')} ({r.get('Confidence', 'N/A')} conf.)  |  "
             f"{r.get('Archetype', 'N/A')} | {r.get('Hand / BH', 'N/A')} | {r.get('Readiness', 'N/A')}"
         )
-        pdf.multi_cell(0, 4, clean_unicode_for_pdf(sub))
+        pdf_write_line(pdf, 4, sub, usable_w)
         if r.get("WTN / ITF / Commitment"):
-            pdf.multi_cell(0, 4, clean_unicode_for_pdf(r["WTN / ITF / Commitment"][:320]))
+            pdf_write_line(pdf, 4, r["WTN / ITF / Commitment"][:320], usable_w)
 
         pdf.set_text_color(0, 0, 0)
         sections = [
@@ -222,13 +259,13 @@ def build_board_pdf(rows: list[dict], division_type: str, school_name: str) -> b
         for title, body in sections:
             if str(body).strip():
                 pdf.set_font("Helvetica", "B", 8.5)
-                pdf.cell(0, 4.2, clean_unicode_for_pdf(f"{title}:"), ln=True)
+                pdf_write_line(pdf, 4.2, f"{title}:", usable_w)
                 pdf.set_font("Helvetica", "", 8.5)
-                pdf.multi_cell(0, 3.9, clean_unicode_for_pdf(body))
+                pdf_write_line(pdf, 3.9, body, usable_w)
 
         pdf.ln(2)
         pdf.set_draw_color(180, 180, 180)
-        pdf.line(10, pdf.get_y(), 200, pdf.get_y())
+        pdf.line(pdf.l_margin, pdf.get_y(), pdf.w - pdf.r_margin, pdf.get_y())
         pdf.ln(2.5)
 
     return bytes(pdf.output())
@@ -293,15 +330,15 @@ def parse_roster_text(client: genai.Client, model_name: str, raw_text: str, team
 def sort_roster_rows(rows: list[dict], mode: str) -> list[dict]:
     col = "Singles UTR" if mode == "UTR" else "Singles WTN"
     if mode == "UTR":
-        return sorted(rows, key=lambda r: (0 if float(r.get(col) or 0) > 0 else 1, -float(r.get(col) or 0)))
-    return sorted(rows, key=lambda r: (0 if float(r.get(col) or 0) > 0 else 1, float(r.get(col) or 999.0)))
+        return sorted(rows, key=lambda r: (0 if safe_float(r.get(col)) > 0 else 1, -safe_float(r.get(col))))
+    return sorted(rows, key=lambda r: (0 if safe_float(r.get(col)) > 0 else 1, safe_float(r.get(col)) or 999.0))
 
 def calc_top6(rows: list[dict], mode: str) -> tuple[float, float, int]:
     """Returns (sum_top6, avg_top6, count_used). Lower WTN is stronger; higher UTR is stronger."""
     col = "Singles UTR" if mode == "UTR" else "Singles WTN"
-    eligible = [float(r[col]) for r in rows if r.get("Reliable", True) and float(r.get(col) or 0) > 0]
+    eligible = [safe_float(r.get(col)) for r in rows if r.get("Reliable", True) and safe_float(r.get(col)) > 0]
     if len(eligible) < 6:
-        eligible = [float(r[col]) for r in rows if float(r.get(col) or 0) > 0]
+        eligible = [safe_float(r.get(col)) for r in rows if safe_float(r.get(col)) > 0]
     eligible.sort(reverse=(mode == "UTR"))
     top = eligible[:6]
     if not top:
@@ -326,8 +363,8 @@ def compare_lineups(
     for i in range(slots):
         a = mine[i] if i < len(mine) else None
         b = opp[i] if i < len(opp) else None
-        a_val = float(a.get(col) or 0) if a else 0.0
-        b_val = float(b.get(col) or 0) if b else 0.0
+        a_val = safe_float(a.get(col)) if a else 0.0
+        b_val = safe_float(b.get(col)) if b else 0.0
 
         edge_txt = "-"
         if a_val > 0 and b_val > 0:
@@ -338,11 +375,11 @@ def compare_lineups(
 
         table_rows.append({
             "Spot": f"#{i + 1}",
-            my_label: a["Name"] if a else "-",
+            my_label: a.get("Name", "-") if a else "-",
             f"{my_label} {mode}": round(a_val, 2) if a_val > 0 else None,
             f"{my_label} Style": (a.get("Archetype") or "-") if a else "-",
             "Edge (+ Us)": edge_txt,
-            opp_label: b["Name"] if b else "-",
+            opp_label: b.get("Name", "-") if b else "-",
             f"{opp_label} {mode}": round(b_val, 2) if b_val > 0 else None,
             f"{opp_label} Style": (b.get("Archetype") or "-") if b else "-",
         })
@@ -400,8 +437,8 @@ with st.sidebar:
     )
 
 # --- Main Tabs ---
-tab_scout, tab_compare, tab_lineups, tab_reels = st.tabs(
-    ["Scout & Board", "Compare 2", "Lineup Compare", "Coach's Cut"]
+tab_scout, tab_compare, tab_lineups, tab_library, tab_reels = st.tabs(
+    ["Scout & Board", "Compare 2", "Lineup Compare", "Team Library", "Coach's Cut"]
 )
 
 # =========================================================
@@ -713,13 +750,16 @@ with tab_scout:
 
             d1, d2 = st.columns(2)
             with d1:
-                pdf_bytes = build_board_pdf(filtered, division_type, school_name)
-                st.download_button(
-                    label="Download Filtered Report (PDF)",
-                    data=pdf_bytes,
-                    file_name="tennis_recruiting_board.pdf",
-                    mime="application/pdf",
-                )
+                try:
+                    pdf_bytes = build_board_pdf(filtered, division_type, school_name)
+                    st.download_button(
+                        label="Download Filtered Report (PDF)",
+                        data=pdf_bytes,
+                        file_name="tennis_recruiting_board.pdf",
+                        mime="application/pdf",
+                    )
+                except Exception as pdf_err:
+                    st.warning(f"PDF export error: {pdf_err}. CSV and cards below still work.")
             with d2:
                 csv_bytes = full_df.to_csv(index=False).encode("utf-8")
                 st.download_button(
@@ -772,7 +812,6 @@ with tab_scout:
                         st.markdown("**Outreach Draft (Text / WhatsApp)**")
                         st.code(r["Outreach Draft"], language=None)
 
-                    # Inline verified sources (fixes Streamlit nested-expander crash)
                     if r.get("Sources"):
                         source_links = " · ".join([f"[{title}]({uri})" for title, uri in r["Sources"][:5]])
                         st.caption(f"Verified web sources: {source_links}")
@@ -821,8 +860,12 @@ with tab_lineups:
 
     r_mode_col, my_name_col, opp_name_col = st.columns([1, 1, 1])
     with r_mode_col:
-        rating_mode = st.radio("Compare Using", ["UTR", "WTN"], horizontal=True,
-                               help="UTR: higher is stronger. WTN: lower is stronger.")
+        rating_mode = st.radio(
+            "Compare Using",
+            ["UTR", "WTN"],
+            horizontal=True,
+            help="UTR: higher is stronger. WTN: lower is stronger.",
+        )
     with my_name_col:
         my_label = st.text_input("My Team Label", value="FDU Tennis")
     with opp_name_col:
@@ -859,7 +902,6 @@ with tab_lineups:
             if opp_raw.strip():
                 st.session_state["opp_roster"] = parse_roster_text(client, model_name, opp_raw, opp_label)
 
-    # Editable tables + JSON download
     ed_a, ed_b = st.columns(2)
     my_active = st.session_state["my_roster"]
     opp_active = st.session_state["opp_roster"]
@@ -889,7 +931,6 @@ with tab_lineups:
 
     if my_active and opp_active:
         st.divider()
-        # Optional What-If recruit simulator
         sim_pool = [r for r in st.session_state["scout_results"] if not r["Name"].startswith("Error")]
         sim_my = list(my_active)
 
@@ -951,7 +992,13 @@ with tab_lineups:
         st.dataframe(comp_df, use_container_width=True, hide_index=True)
 
 # =========================================================
-# TAB 4: COACH'S CUT (BROWSER REEL VIEWER + STORYBOARD)
+# TAB 4: TEAM LIBRARY (35-TEAM WTN-SORTED OPPONENT ROSTERS)
+# =========================================================
+with tab_library:
+    render_team_library_tab(client, model_name)
+
+# =========================================================
+# TAB 5: COACH'S CUT (BROWSER REEL VIEWER + STORYBOARD)
 # =========================================================
 with tab_reels:
     st.subheader("Coach's Cut — Instant Moment Player & Reel Storyboard")
