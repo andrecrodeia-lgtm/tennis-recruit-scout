@@ -17,14 +17,14 @@ LIBRARY_PATH = Path("team_library.json")
 
 # Fallback FDU (M) snapshot (as of 2026-12-29) so the pinned card is never empty
 FALLBACK_FDU_M_PLAYERS = [
-    {"Name": "Tauras Mickus", "WTN": None, "UTR": 11.48, "Country": "LT"},
-    {"Name": "Ko Nagashima", "WTN": None, "UTR": 11.33, "Country": "JP"},
-    {"Name": "Nate Roberman", "WTN": None, "UTR": 11.31, "Country": "US"},
-    {"Name": "Adavait Mahesh Mantri", "WTN": None, "UTR": 11.30, "Country": "SG"},
-    {"Name": "Vincenzo Marchese", "WTN": None, "UTR": 10.66, "Country": "US"},
-    {"Name": "Benjamin Wrann", "WTN": None, "UTR": 10.59, "Country": "GB"},
-    {"Name": "Asaf Schwartz", "WTN": None, "UTR": 10.32, "Country": "IL"},
-    {"Name": "Matias Neira", "WTN": None, "UTR": 9.33, "Country": "EC"},
+    {"Name": "Tauras Mickus", "WTN": None, "UTR": 11.48, "Nationality": "LT"},
+    {"Name": "Ko Nagashima", "WTN": None, "UTR": 11.33, "Nationality": "JP"},
+    {"Name": "Nate Roberman", "WTN": None, "UTR": 11.31, "Nationality": "US"},
+    {"Name": "Adavait Mahesh Mantri", "WTN": None, "UTR": 11.30, "Nationality": "SG"},
+    {"Name": "Vincenzo Marchese", "WTN": None, "UTR": 10.66, "Nationality": "US"},
+    {"Name": "Benjamin Wrann", "WTN": None, "UTR": 10.59, "Nationality": "GB"},
+    {"Name": "Asaf Schwartz", "WTN": None, "UTR": 10.32, "Nationality": "IL"},
+    {"Name": "Matias Neira", "WTN": None, "UTR": 9.33, "Nationality": "EC"},
 ]
 
 
@@ -55,20 +55,12 @@ def _to_rating_table(players: list[dict], fallback_if_empty: list[dict] | None =
             continue
         wtn = p.get("Singles WTN", p.get("WTN"))
         utr = p.get("Singles UTR", p.get("UTR"))
-        country = str(
-            p.get("Country")
-            or p.get("Nationality")
-            or p.get("country")
-            or p.get("nationality")
-            or ""
-        ).strip()
         rows.append({
             "Name": name,
             "WTN": None if wtn in (None, "", 0, 0.0) else float(wtn),
             "UTR": None if utr in (None, "", 0, 0.0) else float(utr),
-            "Country": country or None,
         })
-    return pd.DataFrame(rows, columns=["Name", "WTN", "UTR", "Country"])
+    return pd.DataFrame(rows, columns=["Name", "WTN", "UTR"])
 
 
 def render_pinned_roster_card(title: str, team_data: dict, fallback_players: list[dict] | None = None) -> None:
@@ -92,12 +84,11 @@ def render_pinned_roster_card(title: str, team_data: dict, fallback_players: lis
     st.dataframe(
         df,
         hide_index=True,
-        width="stretch",
+        use_container_width=True,
         column_config={
             "Name": st.column_config.TextColumn("Name"),
             "WTN": st.column_config.NumberColumn("WTN", format="%.2f"),
             "UTR": st.column_config.NumberColumn("UTR", format="%.2f"),
-            "Country": st.column_config.TextColumn("Country"),
         },
     )
 
@@ -137,3 +128,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+    
