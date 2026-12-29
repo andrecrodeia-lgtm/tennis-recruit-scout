@@ -17,14 +17,14 @@ STARTER_TEAMS: dict[str, dict] = {
     "FDU (M)": {
         "division": "Men's Tennis",
         "ita_url": "https://colleges.wearecollegetennis.com/FairleighDickinsonUnivM/Team/Roster",
-        "team_wtn": 0.0,
+        "team_wtn": 12.29,
         "last_updated": "",
         "players": [],
     },
     "St. John's (M)": {
         "division": "Men's Tennis",
         "ita_url": "https://colleges.wearecollegetennis.com/SaintJohnsUniversityNYM/Team",
-        "team_wtn": 0.0,
+        "team_wtn": 7.74,
         "last_updated": "",
         "players": [],
     },
@@ -38,7 +38,7 @@ STARTER_TEAMS: dict[str, dict] = {
     "Army West Point (M)": {
         "division": "Men's Tennis",
         "ita_url": "https://colleges.wearecollegetennis.com/USMilitaryAcademyM/Team",
-        "team_wtn": 0.0,
+        "team_wtn": 9.84,
         "last_updated": "",
         "players": [],
     },
@@ -52,7 +52,7 @@ STARTER_TEAMS: dict[str, dict] = {
     "NJIT (M)": {
         "division": "Men's Tennis",
         "ita_url": "https://colleges.wearecollegetennis.com/NewJerseyInstOfTechM/Team/Roster",
-        "team_wtn": 0.0,
+        "team_wtn": 8.42,
         "last_updated": "",
         "players": [],
     },
@@ -138,7 +138,7 @@ STARTER_TEAMS: dict[str, dict] = {
     "FDU (W)": {
         "division": "Women's Tennis",
         "ita_url": "https://colleges.wearecollegetennis.com/FairleighDickinsonUnivW/Team",
-        "team_wtn": 0.0,
+        "team_wtn": 18.58,
         "last_updated": "",
         "players": [],
     },
@@ -425,13 +425,25 @@ def google_draft_team_roster(
 
 def load_library() -> dict[str, dict]:
     if "team_library" not in st.session_state:
+        base = json.loads(json.dumps(STARTER_TEAMS))
         if DEFAULT_LIBRARY_PATH.exists():
             try:
-                st.session_state["team_library"] = json.loads(DEFAULT_LIBRARY_PATH.read_text(encoding="utf-8"))
+                saved = json.loads(DEFAULT_LIBRARY_PATH.read_text(encoding="utf-8"))
+                for team_key, team_val in saved.items():
+                    if team_key in base:
+                        merged = dict(base[team_key])
+                        for k, v in team_val.items():
+                            if k == "players":
+                                if v:
+                                    merged["players"] = v
+                            elif v not in (None, "", 0.0):
+                                merged[k] = v
+                        base[team_key] = merged
+                    else:
+                        base[team_key] = team_val
             except Exception:
-                st.session_state["team_library"] = json.loads(json.dumps(STARTER_TEAMS))
-        else:
-            st.session_state["team_library"] = json.loads(json.dumps(STARTER_TEAMS))
+                pass
+        st.session_state["team_library"] = base
     return st.session_state["team_library"]
 
 
@@ -442,22 +454,72 @@ def save_library_local(lib: dict[str, dict]) -> None:
         pass
 
 
+def _build_head_to_head(fdu_players: list[dict], opp_players: list[dict], opp_name: str, spots: int = 6) -> pd.DataFrame:
+    fdu_sorted = sort_players_by_wtn(fdu_players)
+    opp_sorted = sort_players_by_wtn(opp_players)
+    rows = []
+    for i in range(spots):
+        mine = fdu_sorted[i] if i < len(fdu_sorted) else None
+        theirs = opp_sorted[i] if i < len(opp_sorted) else None
+        m_wtn = _safe_float(mine.get("Singles WTN")) if mine else 0.0
+        o_wtn = _safe_float(theirs.get("Singles WTN")) if theirs else 0.0
+        if m_wtn > 0 and o_wtn > 0:
+            edge = round(o_wtn - m_wtn, 2)  # Positive = FDU lower (stronger) WTN
+            edge_str = f"{edge:+.2f} (FDU)" if edge > 0 else (f"{edge:+.2f} (Opp)" if edge < 0 else "0.00")
+        else:
+            edge_str = "-"
+        rows.append({
+            "Line": f"#{i + 1}",
+            "FDU Player": mine["Name"] if mine else "-",
+            "FDU WTN": f"{m_wtn:.2f}" if m_wtn > 0 else "-",
+            "WTN Edge": edge_str,
+            f"{opp_name} WTN": f"{o_wtn:.2f}" if o_wtn > 0 else "-",
+            f"{opp_name} Player": theirs["Name"] if theirs else "-",
+        })
+    return pd.DataFrame(rows)
+
+
+def _render_roster_editor(team_key: str, team_data: dict, lib: dict[str, dict], compact: bool = False) -> None:
+    players = team_data.get("players", [])
+    if players:
+        df = pd.DataFrame(sort_players_by_wtn(players))
+        cols = ["WTN Order", "Top 8", "Name", "Singles WTN", "Class", "Hand", "Active"] if compact else list(df.columns)
+        df_view = df[[c for c in cols if c in df.columns]]
+        edited = st.data_editor(
+            df_view,
+            num_rows="dynamic",
+            use_container_width=True,
+            hide_index=True,
+            disabled=["WTN Order", "Top 8"],
+            key=f"tl_editor_{team_key}_{'pin' if compact else 'full'}",
+        )
+        existing_map = {str(p.get("Name") or "").strip().lower(): p for p in players}
+        merged_rows = []
+        for r in edited.to_dict("records"):
+            base_row = dict(existing_map.get(str(r.get("Name") or "").strip().lower(), {}))
+            base_row.update(r)
+            merged_rows.append(base_row)
+        team_data["players"] = sort_players_by_wtn(merged_rows)
+        save_library_local(lib)
+    else:
+        st.info(f"No players saved for {team_key} yet. Click **Open ITA Page**, copy the Roster tab, paste below, and save.")
+
+
 # --- Drop-In Streamlit Tab Renderer ---
 def render_team_library_tab(client: genai.Client, model_name: str) -> None:
-    st.subheader("Opponent Team Library (WTN-Sorted Rosters)")
+    st.subheader("Opponent Team Library (Pinned FDU + WTN-Sorted Rosters)")
     st.caption(
-        "Preloaded with your 35 verified teams (17 Men's + 18 Women's). Refreshing a roster preserves previously "
-        "saved YouTube links, visual cues, and scouting notes. Lower WTN = stronger player."
+        "Your FDU roster stays pinned for instant side-by-side comparison. Refreshing a roster preserves "
+        "previously saved YouTube links, visual cues, and scouting notes. Lower WTN = stronger player."
     )
 
     lib = load_library()
 
-    # Division filter, team picker, and Add New Team popover
     div_col, sel_col, add_col = st.columns([1.2, 2, 1.2])
     with div_col:
         div_filter = st.radio(
             "Filter",
-            ["All", "Men's Tennis", "Women's Tennis"],
+            ["Men's Tennis", "Women's Tennis", "All"],
             horizontal=True,
             key="tl_div_filter",
         )
@@ -487,24 +549,61 @@ def render_team_library_tab(client: genai.Client, model_name: str) -> None:
         st.info(f"No teams saved under {div_filter} yet.")
         return
 
+    fdu_key = "FDU (W)" if div_filter == "Women's Tennis" else "FDU (M)"
+    opp_choices = [k for k in filtered_names if k != fdu_key] or filtered_names
     with sel_col:
-        selected_team = st.selectbox("Select Opponent / Team", filtered_names, key="tl_select_team")
+        selected_team = st.selectbox("Opponent to Compare & Scout", opp_choices, key="tl_select_team")
 
+    fdu_team = lib.get(fdu_key, {"team_wtn": 0.0, "players": [], "ita_url": ""})
     team = lib[selected_team]
-    m1, m2, m3, m4 = st.columns([1, 1, 1, 2])
-    team_wtn_val = _safe_float(team.get("team_wtn"))
-    m1.metric("Team WTN", f"{team_wtn_val:.2f}" if team_wtn_val > 0 else "N/A")
-    m2.metric("Players Saved", len(team.get("players", [])))
-    m3.metric("Total Teams", len(lib))
-    with m4:
+
+    # Pinned FDU vs Selected Opponent side-by-side
+    pin_l, pin_r = st.columns(2)
+    with pin_l:
+        fdu_wtn = _safe_float(fdu_team.get("team_wtn"))
+        st.markdown(f"### Pinned: {fdu_key}")
+        st.caption(f"Team WTN: **{fdu_wtn:.2f}**" if fdu_wtn > 0 else "Team WTN: N/A")
+        _render_roster_editor(fdu_key, fdu_team, lib, compact=True)
+    with pin_r:
+        opp_wtn = _safe_float(team.get("team_wtn"))
+        st.markdown(f"### Opponent: {selected_team}")
+        st.caption(
+            f"Team WTN: **{opp_wtn:.2f}**  |  Last updated: {team.get('last_updated') or 'Never'}"
+            if opp_wtn > 0 else f"Team WTN: N/A  |  Last updated: {team.get('last_updated') or 'Never'}"
+        )
         if team.get("ita_url"):
             st.link_button("Open ITA Page (Copy Roster Table)", team["ita_url"])
-        st.caption(f"{team.get('division', '')}  |  Last updated: {team.get('last_updated') or 'Never'}")
+        _render_roster_editor(selected_team, team, lib, compact=True)
 
-    # Load / Refresh Roster
+    # Instant Singles Top 6 comparison
+    if fdu_team.get("players") and team.get("players") and selected_team != fdu_key:
+        st.markdown("#### Instant Singles WTN Comparison (Top 6)")
+        st.dataframe(
+            _build_head_to_head(fdu_team["players"], team["players"], selected_team, spots=6),
+            use_container_width=True,
+            hide_index=True,
+        )
+
+    st.divider()
+
+    # Roster coverage overview across all 35 teams
+    with st.expander("All 35 Teams Status (See Which Rosters Still Need Paste)"):
+        status_rows = [
+            {
+                "Team": k,
+                "Division": v.get("division", ""),
+                "Players": len(v.get("players", [])),
+                "Team WTN": _safe_float(v.get("team_wtn")) or None,
+                "Last Updated": v.get("last_updated") or "Empty",
+            }
+            for k, v in sorted(lib.items())
+        ]
+        st.dataframe(pd.DataFrame(status_rows), use_container_width=True, hide_index=True)
+
+    # Paste / Refresh selected team
     paste_txt = st.text_area(
         f"Paste {selected_team} roster from ITA Roster tab / athletics site (or CSV)",
-        height=130,
+        height=120,
         key=f"tl_paste_{selected_team}",
         placeholder="Open the ITA page above (click the Roster tab if it lands on /Team), highlight the full table, copy, and paste here.",
     )
@@ -554,39 +653,7 @@ def render_team_library_tab(client: genai.Client, model_name: str) -> None:
             st.success("Sorted by Singles WTN.")
             st.rerun()
 
-    # Editable WTN-Ordered Table (with Top 8 highlights & Match-Prep slots)
-    players = team.get("players", [])
-    if players:
-        df = pd.DataFrame(sort_players_by_wtn(players))
-        edited = st.data_editor(
-            df,
-            num_rows="dynamic",
-            use_container_width=True,
-            hide_index=True,
-            disabled=["WTN Order", "Top 8"],
-            key=f"tl_editor_{selected_team}",
-        )
-        team["players"] = sort_players_by_wtn(edited.to_dict("records"))
-
-        c_exp, c_top = st.columns(2)
-        with c_exp:
-            st.download_button(
-                f"Export {selected_team} (CSV)",
-                data=pd.DataFrame(team["players"]).to_csv(index=False).encode("utf-8"),
-                file_name=f"{selected_team.lower().replace(' ', '_').replace('(', '').replace(')', '')}_wtn.csv",
-                mime="text/csv",
-            )
-        with c_top:
-            top8 = [p["Name"] for p in team["players"] if p.get("Top 8")]
-            st.caption("Current Singles Top 8 (by WTN): " + (", ".join(top8) if top8 else "No rated players yet"))
-
-        if team.get("sources"):
-            src_links = " · ".join([f"[{t}]({u})" for t, u in team["sources"][:5]])
-            st.caption(f"Last web lookup sources: {src_links}")
-    else:
-        st.info("No players saved for this team yet. Click **Open ITA Page** above, copy the roster table, paste it in, and hit **Parse Paste, Sort by WTN & Save**.")
-
-    # Backup / Restore placed below the editor so latest edits are captured in downloads
+    # Backup / Restore
     st.divider()
     st.caption("Streamlit Cloud resets local files on redeploy/restart — download a backup after updating rosters (or commit it to GitHub as `team_library.json`).")
     b1, b2 = st.columns(2)
