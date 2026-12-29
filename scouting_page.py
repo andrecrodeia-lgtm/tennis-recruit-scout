@@ -69,7 +69,12 @@ def search_youtube_top_video(query: str, yt_api_key: str) -> dict[str, str] | No
     }
 
 
-def summarize_video_with_gemini(client: genai.Client, video_url: str, player_name: str) -> str:
+def summarize_video_with_gemini(
+    client: genai.Client,
+    video_url: str,
+    player_name: str,
+    model_name: str = "gemini-helium",
+) -> str:
     prompt = (
         f"You are a college tennis coach scouting {player_name} from this pre-college recruiting video. "
         "Summarize:\n"
@@ -78,7 +83,7 @@ def summarize_video_with_gemini(client: genai.Client, video_url: str, player_nam
         "Refer to the footage as a recruiting video or video."
     )
     interaction = client.interactions.create(
-        model="gemini-helium",
+        model=model_name,
         input=[
             {"type": "video", "uri": video_url},
             {"type": "text", "text": prompt},
@@ -87,13 +92,16 @@ def summarize_video_with_gemini(client: genai.Client, video_url: str, player_nam
     return interaction.output_text
 
 
-def render_scouting_page() -> None:
+def render_scouting_page(client: genai.Client | None = None, model_name: str | None = None) -> None:
     st.title("Pre-College Scouting")
-    st.caption("Name + CC Score from the roster, YouTube search without school name, and strengths/weaknesses for 3 players.")
+    st.caption(
+        "Name + CC Score from the roster, YouTube search without school name, and strengths/weaknesses for 3 players."
+    )
 
-    library, status = load_team_library_with_status(LIBRARY_PATH)
-    if status:
-        st.warning(status)
+    loaded = load_team_library_with_status(LIBRARY_PATH)
+    if getattr(loaded, "error", None):
+        st.warning(loaded.error)
+    library = getattr(loaded, "data", {}) or {}
     if not library:
         st.stop()
 
@@ -134,12 +142,13 @@ def render_scouting_page() -> None:
     notes_store = load_notes()
     gemini_key = st.secrets.get("GEMINI_API_KEY", "")
     yt_key = st.secrets.get("YOUTUBE_API_KEY", "")
+    active_client = client or (genai.Client(api_key=gemini_key) if gemini_key else None)
+    active_model = model_name or "gemini-helium"
 
     if st.button("Auto-Scout Selected (up to 3)", type="primary", disabled=not selected):
-        if not gemini_key or not yt_key:
+        if not active_client or not yt_key:
             st.error("Add GEMINI_API_KEY and YOUTUBE_API_KEY in Streamlit Community Cloud → Settings → Secrets.")
         else:
-            client = genai.Client(api_key=gemini_key)
             for name in selected:
                 query = f'"{name}" college tennis recruiting video'
                 cc_val = lookup[name].get("CC Score")
@@ -154,7 +163,12 @@ def render_scouting_page() -> None:
                                 "summary": "No public recruiting video found.",
                             }
                         else:
-                            summary = summarize_video_with_gemini(client, video["url"], name)
+                            summary = summarize_video_with_gemini(
+                                active_client,
+                                video["url"],
+                                name,
+                                model_name=active_model,
+                            )
                             notes_store[f"{team}::{name}"] = {
                                 "cc_score": cc_val,
                                 "video_url": video["url"],
