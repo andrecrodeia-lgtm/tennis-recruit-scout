@@ -2,820 +2,322 @@
   "FDU (M)": {
     "division": "Men's Tennis",
     "ita_url": "https://colleges.wearecollegetennis.com/FairleighDickinsonUnivM/Team/Roster",
-    "team_wtn": 0.0,
+    "team_wtn": 12.29,
+    "power_6": 66.7,
     "last_updated": "2026-12-29",
     "players": [
-      {
-        "WTN Order": "#1",
-        "Top 8": true,
-        "Name": "Tauras Mickus",
-        "Singles WTN": 10.09,
-        "Doubles WTN": 0.0,
-        "Class": "Sr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "#2",
-        "Top 8": true,
-        "Name": "Ko Nagashima",
-        "Singles WTN": 12.87,
-        "Doubles WTN": 0.0,
-        "Class": "Fr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "#3",
-        "Top 8": true,
-        "Name": "Adavait Mantri",
-        "Singles WTN": 13.09,
-        "Doubles WTN": 0.0,
-        "Class": "Fr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "#4",
-        "Top 8": true,
-        "Name": "Vincenzo Marchese",
-        "Singles WTN": 14.07,
-        "Doubles WTN": 0.0,
-        "Class": "Jr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "#5",
-        "Top 8": true,
-        "Name": "Arya Subaash Prabhu",
-        "Singles WTN": 16.43,
-        "Doubles WTN": 0.0,
-        "Class": "Jr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Asaf Schwartz",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "Sr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Ben Wrann",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "Jr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Matias Neira",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "Sr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Nate Roberman",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "Jr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      }
+      {"Name": "Tauras Mickus", "Singles UTR": 11.48, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "LT"},
+      {"Name": "Ko Nagashima", "Singles UTR": 11.33, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "JP"},
+      {"Name": "Nate Roberman", "Singles UTR": 11.31, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Adavait Mahesh Mantri", "Singles UTR": 11.3, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "SG"},
+      {"Name": "Vincenzo Marchese", "Singles UTR": 10.66, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Benjamin Wrann", "Singles UTR": 10.59, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
+      {"Name": "Asaf Schwartz", "Singles UTR": 10.32, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IL"},
+      {"Name": "Matias Neira", "Singles UTR": 9.33, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "EC"}
     ]
-  },
-  "St. John's (M)": {
-    "division": "Men's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/SaintJohnsUniversityNYM/Team",
-    "team_wtn": 0.0,
-    "last_updated": "2026-12-29",
-    "players": [
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Adam Kresina",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "Sr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Armando Sotelo",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "Sr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Enrique Lana Almeida",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "Fr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Maksym Kalabishka",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "Fr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Marc Puig Mont",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "Fr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Marek Nano",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "So.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Mats Pottbecker",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "So.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Radomir Tomic",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "Sr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Semen Agynskyy",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "Sr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Sergej Zivkovic",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "So.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Taichi Wakamatsu",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "So.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Venedikt Tsirikidze",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "So.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      }
-    ]
-  },
-  "St. Bonaventure (M)": {
-    "division": "Men's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/SaintBonaventureUniversityM/Team",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "Army West Point (M)": {
-    "division": "Men's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/USMilitaryAcademyM/Team",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "Lafayette (M)": {
-    "division": "Men's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/LafayetteCollegeM/Team",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
   },
   "NJIT (M)": {
     "division": "Men's Tennis",
     "ita_url": "https://colleges.wearecollegetennis.com/NewJerseyInstOfTechM/Team/Roster",
     "team_wtn": 8.42,
+    "power_6": 73.84,
     "last_updated": "2026-12-29",
     "players": [
-      {
-        "WTN Order": "#1",
-        "Top 8": true,
-        "Name": "Arijan Kaliterna",
-        "Singles WTN": 7.64,
-        "Doubles WTN": 0.0,
-        "Class": "Fr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "#2",
-        "Top 8": true,
-        "Name": "Yerassyl Bakhtiyar",
-        "Singles WTN": 8.26,
-        "Doubles WTN": 0.0,
-        "Class": "So.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "#3",
-        "Top 8": true,
-        "Name": "Soma Fukuhara",
-        "Singles WTN": 8.27,
-        "Doubles WTN": 0.0,
-        "Class": "Jr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "#4",
-        "Top 8": true,
-        "Name": "Riccardo Campagnola",
-        "Singles WTN": 8.64,
-        "Doubles WTN": 0.0,
-        "Class": "Jr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "#5",
-        "Top 8": true,
-        "Name": "Parv Patel",
-        "Singles WTN": 8.67,
-        "Doubles WTN": 0.0,
-        "Class": "Fr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "#6",
-        "Top 8": true,
-        "Name": "Maxime Hankins",
-        "Singles WTN": 9.02,
-        "Doubles WTN": 0.0,
-        "Class": "Jr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "#7",
-        "Top 8": true,
-        "Name": "Francisco Guimaraes",
-        "Singles WTN": 9.03,
-        "Doubles WTN": 0.0,
-        "Class": "So.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "#8",
-        "Top 8": true,
-        "Name": "Severin Risan",
-        "Singles WTN": 11.18,
-        "Doubles WTN": 0.0,
-        "Class": "Sr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "#9",
-        "Top 8": false,
-        "Name": "Tom Sorin",
-        "Singles WTN": 12.1,
-        "Doubles WTN": 0.0,
-        "Class": "Sr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "#10",
-        "Top 8": false,
-        "Name": "Juan Diego Argenal",
-        "Singles WTN": 13.33,
-        "Doubles WTN": 0.0,
-        "Class": "Jr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      }
+      {"Name": "Arijan Kaliterna", "Singles UTR": 12.71, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "FR"},
+      {"Name": "Riccardo Campagnola", "Singles UTR": 12.54, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IT"},
+      {"Name": "Erasyl Bakhtiyar", "Singles UTR": 12.44, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "KZ"},
+      {"Name": "Soma Fukuhara", "Singles UTR": 12.22, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "JP"},
+      {"Name": "Francisco Guimarães", "Singles UTR": 12.06, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "PT"},
+      {"Name": "Maxime Hankins", "Singles UTR": 11.84, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "FR"},
+      {"Name": "Parv Patel", "Singles UTR": 11.54, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IN"},
+      {"Name": "Severin Risan", "Singles UTR": 11.51, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "NO"},
+      {"Name": "Juan Diego Argenal", "Singles UTR": null, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GT"}
+    ]
+  },
+  "STAC (M)": {
+    "division": "Men's Tennis",
+    "ita_url": "https://colleges.wearecollegetennis.com/SaintThomasAquinasCollegeM/Team",
+    "team_wtn": 0.0,
+    "power_6": 67.6,
+    "last_updated": "2026-12-29",
+    "players": [
+      {"Name": "Henry Ronnberg", "Singles UTR": 11.9, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "SE"},
+      {"Name": "Theo Renoux", "Singles UTR": 11.69, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "FR"},
+      {"Name": "Felix Littlejohn", "Singles UTR": 11.46, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "AU"},
+      {"Name": "Nagamitsu Kuroda", "Singles UTR": 11.11, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "JP"},
+      {"Name": "Noel Schöne", "Singles UTR": 10.86, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "DE"},
+      {"Name": "Nathan Yacar", "Singles UTR": 10.57, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "AR"},
+      {"Name": "Victor Tauson", "Singles UTR": 10.53, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "BE"},
+      {"Name": "Marc Sonderegger", "Singles UTR": 10.01, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CH"},
+      {"Name": "Mirco Koledin", "Singles UTR": 9.48, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "MK"}
+    ]
+  },
+  "Temple (M)": {
+    "division": "Men's Tennis",
+    "ita_url": "https://colleges.wearecollegetennis.com/TempleUniversityM/Team",
+    "team_wtn": 0.0,
+    "power_6": 71.31,
+    "last_updated": "2026-12-29",
+    "players": [
+      {"Name": "Doruk Calikoglu", "Singles UTR": 12.26, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "TR"},
+      {"Name": "Julian Forer", "Singles UTR": 12.24, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "DE"},
+      {"Name": "Aayush Bhat", "Singles UTR": 11.98, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IN"},
+      {"Name": "Oliver Moisés Aguilar", "Singles UTR": 11.66, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "João Carqueija", "Singles UTR": 11.65, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "BR"},
+      {"Name": "Adrien Ducruet", "Singles UTR": 11.48, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "FR"},
+      {"Name": "Maj Najvirt Kolaric", "Singles UTR": 11.37, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "SI"},
+      {"Name": "Matteo Crespi", "Singles UTR": 11.28, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IT"},
+      {"Name": "Harshith Reddy Pennabadi", "Singles UTR": 9.49, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IN"}
+    ]
+  },
+  "Lafayette (M)": {
+    "division": "Men's Tennis",
+    "ita_url": "https://colleges.wearecollegetennis.com/LafayetteCollegeM/Team",
+    "team_wtn": 0.0,
+    "power_6": 64.74,
+    "last_updated": "2026-12-29",
+    "players": [
+      {"Name": "Ricardo Espaillat", "Singles UTR": 11.27, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Tomas Grygalis", "Singles UTR": 10.91, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Derrin Lerner", "Singles UTR": 10.85, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Piotr Kowalik", "Singles UTR": 10.76, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "PL"},
+      {"Name": "Andreas Foong", "Singles UTR": 10.73, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "John Dickens", "Singles UTR": 10.19, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Aidan Mahaffey", "Singles UTR": 9.71, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Tyler Mahaffey", "Singles UTR": 9.5, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Owen Studdiford", "Singles UTR": 8.78, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
     ]
   },
   "Lehigh (M)": {
     "division": "Men's Tennis",
     "ita_url": "https://colleges.wearecollegetennis.com/LehighUniversityM/Team",
     "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "STAC (M)": {
-    "division": "Men's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/SaintThomasAquinasCollegeM/Team",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
+    "power_6": 69.78,
+    "last_updated": "2026-12-29",
+    "players": [
+      {"Name": "Alex Van Lumich", "Singles UTR": 12.41, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
+      {"Name": "Aleksandar Daskalovic", "Singles UTR": 11.79, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "RS"},
+      {"Name": "Kosei Ogata", "Singles UTR": 11.68, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "JP"},
+      {"Name": "Benedict Horn-Bourque", "Singles UTR": 11.45, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Ofer Hacohen", "Singles UTR": 11.23, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IL"},
+      {"Name": "Patrick Mihai", "Singles UTR": 11.19, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "RO"},
+      {"Name": "Henry Stoller", "Singles UTR": 11.18, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Thomas Raney", "Singles UTR": 10.57, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Julian Winter", "Singles UTR": 10.51, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "DE"}
+    ]
   },
   "Monmouth (M)": {
     "division": "Men's Tennis",
     "ita_url": "https://colleges.wearecollegetennis.com/MonmouthUniversityM/Team",
     "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
+    "power_6": 69.88,
+    "last_updated": "2026-12-29",
+    "players": [
+      {"Name": "Oleksandr Vysochenko", "Singles UTR": 12.28, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Santiago Ledesma", "Singles UTR": 11.94, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Luka Sauer Jimenez", "Singles UTR": 11.65, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Eñaut Garcia Beitia", "Singles UTR": 11.36, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
+      {"Name": "Axel Engström", "Singles UTR": 11.36, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "SE"},
+      {"Name": "Otakar Ungerman", "Singles UTR": 11.26, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CZ"},
+      {"Name": "Aidan Miller", "Singles UTR": 10.9, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "James Anzalone", "Singles UTR": 10.3, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
+    ]
   },
-  "LIU (M)": {
+  "St. Bonaventure (M)": {
     "division": "Men's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/LongIslandUniversityM/Team/Roster",
+    "ita_url": "https://colleges.wearecollegetennis.com/SaintBonaventureUniversityM/Team",
     "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "Navy (M)": {
-    "division": "Men's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/USNavalAcademyM/Team",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "Le Moyne (M)": {
-    "division": "Men's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/LeMoyneCollegeM/Team",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "Binghamton (M)": {
-    "division": "Men's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/BinghamtonUniversitySUNYM/Team/",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "Chicago State (M)": {
-    "division": "Men's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/ChicagoStateUniversityM/Team",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
+    "power_6": 63.11,
+    "last_updated": "2026-12-29",
+    "players": [
+      {"Name": "Davis Matney", "Singles UTR": 11.72, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Chase Cahill-Welsh", "Singles UTR": 10.59, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Dilraj Dhillon", "Singles UTR": 10.46, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Vicente Paniagua", "Singles UTR": 10.34, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "BO"},
+      {"Name": "Salvador Rallin", "Singles UTR": 10.0, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
+      {"Name": "Benediktas Verkovskis", "Singles UTR": 9.98, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "LT"},
+      {"Name": "Daniel Strandberg", "Singles UTR": 8.68, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Luke Ollivierre", "Singles UTR": 8.18, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Jonah Lowe", "Singles UTR": 4.55, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
+    ]
   },
   "Delaware (M)": {
     "division": "Men's Tennis",
     "ita_url": "https://colleges.wearecollegetennis.com/UniversityOfDelawareM/Team/Roster",
     "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
+    "power_6": 73.31,
+    "last_updated": "2026-12-29",
+    "players": [
+      {"Name": "Adam Bojkovic", "Singles UTR": 12.61, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Federico Garbero", "Singles UTR": 12.45, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IT"},
+      {"Name": "Luke Tollenaar", "Singles UTR": 12.38, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "NL"},
+      {"Name": "Pere Prat Turró", "Singles UTR": 12.15, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
+      {"Name": "Mason Robins", "Singles UTR": 11.99, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Matteus Froberg Dahlin", "Singles UTR": 11.7, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "SE"},
+      {"Name": "John Gentek", "Singles UTR": 11.64, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "James Sclater", "Singles UTR": 11.18, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
+      {"Name": "Mario Beckles", "Singles UTR": 10.19, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
+    ]
   },
-  "Temple (M)": {
+  "Army West Point (M)": {
     "division": "Men's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/TempleUniversityM/Team",
+    "ita_url": "https://colleges.wearecollegetennis.com/USMilitaryAcademyM/Team",
+    "team_wtn": 9.84,
+    "power_6": 70.32,
+    "last_updated": "2026-12-29",
+    "players": [
+      {"Name": "Jackson Armistead", "Singles UTR": 12.19, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Jimin Jung", "Singles UTR": 11.9, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Alan Ton", "Singles UTR": 11.81, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Matias Feoli", "Singles UTR": 11.78, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Rudy Mazzola", "Singles UTR": 11.47, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Tucker Culpepper", "Singles UTR": 11.16, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Davis McDonald", "Singles UTR": 11.14, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Jackson Hinderberger", "Singles UTR": 11.1, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Grady Callahan", "Singles UTR": 10.77, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
+    ]
+  },
+  "Chicago State (M)": {
+    "division": "Men's Tennis",
+    "ita_url": "https://colleges.wearecollegetennis.com/ChicagoStateUniversityM/Team",
     "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
+    "power_6": 63.73,
+    "last_updated": "2026-12-29",
+    "players": [
+      {"Name": "Yurii Hoida", "Singles UTR": 11.25, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "UA"},
+      {"Name": "Cesar Coloma", "Singles UTR": 11.08, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "PE"},
+      {"Name": "Joao Teixeira", "Singles UTR": 10.67, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "PT"},
+      {"Name": "Stefan Djokovic", "Singles UTR": 10.58, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "RS"},
+      {"Name": "Esi Molefe", "Singles UTR": 10.27, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "BW"},
+      {"Name": "Shang-En Kao", "Singles UTR": 9.85, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "TW"},
+      {"Name": "Justin Atkins", "Singles UTR": 8.73, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "JM"}
+    ]
+  },
+  "St. John's (M)": {
+    "division": "Men's Tennis",
+    "ita_url": "https://colleges.wearecollegetennis.com/SaintJohnsUniversityNYM/Team",
+    "team_wtn": 7.74,
+    "power_6": 76.23,
+    "last_updated": "2026-12-29",
+    "players": [
+      {"Name": "Semen Aginskiy", "Singles UTR": 13.15, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "UA"},
+      {"Name": "Adam Kresina", "Singles UTR": 12.89, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CZ"},
+      {"Name": "Radomir Tomic", "Singles UTR": 12.87, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "BA"},
+      {"Name": "Maksym Kalabishka", "Singles UTR": 12.57, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "UA"},
+      {"Name": "Sergej Zivkovic", "Singles UTR": 12.41, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "RS"},
+      {"Name": "Taichi Wakamatsu", "Singles UTR": 12.31, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "JP"},
+      {"Name": "Venedikt Tsirikidze", "Singles UTR": 12.09, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GE"},
+      {"Name": "Marek Nano", "Singles UTR": 12.03, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "SK"},
+      {"Name": "Mats Pottbecker", "Singles UTR": 11.94, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "DE"}
+    ]
+  },
+  "Le Moyne (M)": {
+    "division": "Men's Tennis",
+    "ita_url": "https://colleges.wearecollegetennis.com/LeMoyneCollegeM/Team",
+    "team_wtn": 0.0,
+    "power_6": 66.76,
+    "last_updated": "2026-12-29",
+    "players": [
+      {"Name": "Emmanuel Cottle", "Singles UTR": 11.65, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Carlo Zucchini Solimei", "Singles UTR": 11.4, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IT"},
+      {"Name": "Luke Hoyland", "Singles UTR": 11.02, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
+      {"Name": "Callum Matthew", "Singles UTR": 10.99, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
+      {"Name": "Gabriel Segubiense", "Singles UTR": 10.96, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Lorenzo Bortolaso", "Singles UTR": 10.72, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IT"},
+      {"Name": "Navya Verma", "Singles UTR": 10.66, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IN"},
+      {"Name": "Justin Barrett", "Singles UTR": 10.5, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Yegor Boyev", "Singles UTR": 9.88, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GB"}
+    ]
+  },
+  "Mercyhurst (M)": {
+    "division": "Men's Tennis",
+    "ita_url": "",
+    "team_wtn": 0.0,
+    "power_6": 64.15,
+    "last_updated": "2026-12-29",
+    "players": [
+      {"Name": "Danylo Rekun", "Singles UTR": 11.68, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "UA"},
+      {"Name": "Nikola Radisic", "Singles UTR": 11.4, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "RS"},
+      {"Name": "Petar Belosovich", "Singles UTR": 11.38, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "RS"},
+      {"Name": "Reece Dennis", "Singles UTR": 10.62, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
+      {"Name": "Mykhailo Polishchuk", "Singles UTR": 10.3, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "UA"},
+      {"Name": "David Mengher", "Singles UTR": 10.29, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Julius Damaske", "Singles UTR": 10.14, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "DE"},
+      {"Name": "Francisco Javier Sanchez Sanchez", "Singles UTR": 9.78, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
+      {"Name": "Kirin Do", "Singles UTR": 5.87, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
+    ]
+  },
+  "Binghamton (M)": {
+    "division": "Men's Tennis",
+    "ita_url": "https://colleges.wearecollegetennis.com/BinghamtonUniversitySUNYM/Team/",
+    "team_wtn": 0.0,
+    "power_6": 67.2,
+    "last_updated": "2026-12-29",
+    "players": [
+      {"Name": "Filipe Costa", "Singles UTR": 11.81, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "BR"},
+      {"Name": "Andre Ajed", "Singles UTR": 11.44, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Zihe Liao", "Singles UTR": 11.28, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "PT"},
+      {"Name": "Radu Valentin Filipache", "Singles UTR": 11.06, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "RO"},
+      {"Name": "Milan Icboyun", "Singles UTR": 10.96, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "FR"},
+      {"Name": "Ioannis Sakkas", "Singles UTR": 10.63, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GR"},
+      {"Name": "Shashank Pennabadi", "Singles UTR": 10.31, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Vonn Dudek", "Singles UTR": 10.02, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
+    ]
+  },
+  "Stonehill (M)": {
+    "division": "Men's Tennis",
+    "ita_url": "",
+    "team_wtn": 0.0,
+    "power_6": 66.85,
+    "last_updated": "2026-12-29",
+    "players": [
+      {"Name": "Alessandro Munoz", "Singles UTR": 11.5, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Benjamin Beaudry", "Singles UTR": 11.39, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Guillermo Bennaton", "Singles UTR": 11.21, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "HN"},
+      {"Name": "Hector Cebrian", "Singles UTR": 10.95, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
+      {"Name": "Nicolas Arredondo", "Singles UTR": 10.89, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Hayden Grech", "Singles UTR": 10.88, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "João Ogando Monteiro Machado", "Singles UTR": 10.49, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "BR"},
+      {"Name": "Guillem Davasse Vidal", "Singles UTR": 10.26, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
+      {"Name": "Jacob Andreas Borch-Nielsen", "Singles UTR": 9.83, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "NO"}
+    ]
   },
   "Wagner (M)": {
     "division": "Men's Tennis",
     "ita_url": "https://colleges.wearecollegetennis.com/WagnerCollegeM/Team",
     "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "FDU (W)": {
-    "division": "Women's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/FairleighDickinsonUnivW/Team",
-    "team_wtn": 18.58,
+    "power_6": 69.47,
     "last_updated": "2026-12-29",
     "players": [
-      {
-        "WTN Order": "#1",
-        "Top 8": true,
-        "Name": "Julia Fix",
-        "Singles WTN": 19.01,
-        "Doubles WTN": 0.0,
-        "Class": "Fr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Ann Kato",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "Jr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Evelina Zhuk",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "So.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Katsiaryna Kostsina",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "Sr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Laura Galeano",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "Fr.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Oleksandra Ovsiienko",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "So.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      },
-      {
-        "WTN Order": "Unrated",
-        "Top 8": false,
-        "Name": "Sophia Fredericks-McKee",
-        "Singles WTN": 0.0,
-        "Doubles WTN": 0.0,
-        "Class": "So.",
-        "Hand": "",
-        "Active": true,
-        "YouTube URL": "",
-        "Visual Cue": "",
-        "Strengths (3 bullets)": "",
-        "Weaknesses (3 bullets)": "",
-        "On-Court Plan": ""
-      }
+      {"Name": "Lukas Escher", "Singles UTR": 12.01, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "DE"},
+      {"Name": "Tyler Nguyen", "Singles UTR": 11.81, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Eddie Schmidt", "Singles UTR": 11.79, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "DE"},
+      {"Name": "Nicola Bottelberghs", "Singles UTR": 11.5, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "BE"},
+      {"Name": "Joshua Zhao", "Singles UTR": 11.3, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "CA"},
+      {"Name": "Ryan Szilagy", "Singles UTR": 11.03, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Vibhu Challagundla", "Singles UTR": 10.06, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "IN"}
     ]
   },
-  "Delaware (W)": {
-    "division": "Women's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/UniversityOfDelawareW/Team",
+  "LIU (M)": {
+    "division": "Men's Tennis",
+    "ita_url": "https://colleges.wearecollegetennis.com/LongIslandUniversityM/Team/Roster",
     "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "Boston College (W)": {
-    "division": "Women's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/BostonCollegeW/Team/",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "Army West Point (W)": {
-    "division": "Women's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/USMilitaryAcademyW/Team/Roster",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "St. Bonaventure (W)": {
-    "division": "Women's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/SaintBonaventureUniversityW/Team",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "Lafayette (W)": {
-    "division": "Women's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/LafayetteCollegeW/Team",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "Fordham (W)": {
-    "division": "Women's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/FordhamUniversityW/Team",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "Columbia (W)": {
-    "division": "Women's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/ColumbiaUniversityW/Team",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "Cornell (W)": {
-    "division": "Women's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/CornellUniversityW/Team",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "NJIT (W)": {
-    "division": "Women's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/NewJerseyInstOfTechW/Team",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "LIU (W)": {
-    "division": "Women's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/LongIslandUniversityW/Team",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "RPI (W)": {
-    "division": "Women's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/RensselaerPolytechInstW/Team/Roster",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "Chicago State (W)": {
-    "division": "Women's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/ChicagoStateUniversityW/Team",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "Le Moyne (W)": {
-    "division": "Women's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/LeMoyneCollegeW/Team",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "Binghamton (W)": {
-    "division": "Women's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/BinghamtonUniversitySUNYW/Team/",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "New Haven (W)": {
-    "division": "Women's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/UnivOfNewHavenW/Team",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "Temple (W)": {
-    "division": "Women's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/TempleUniversityW/Team",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
-  },
-  "Wagner (W)": {
-    "division": "Women's Tennis",
-    "ita_url": "https://colleges.wearecollegetennis.com/WagnerCollegeW/Team",
-    "team_wtn": 0.0,
-    "last_updated": "",
-    "players": []
+    "power_6": 66.47,
+    "last_updated": "2026-12-29",
+    "players": [
+      {"Name": "Victor Sjöström", "Singles UTR": 11.51, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "SE"},
+      {"Name": "Diego Santiago", "Singles UTR": 11.36, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "ES"},
+      {"Name": "Jack Brimm", "Singles UTR": 11.2, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
+      {"Name": "Leonidas Lazarides", "Singles UTR": 11.16, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "GB"},
+      {"Name": "Ansh Chadha", "Singles UTR": 10.66, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"},
+      {"Name": "Erwan Colin", "Singles UTR": 10.56, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "FR"},
+      {"Name": "Robert Chen", "Singles UTR": 10.08, "Singles WTN": null, "Doubles WTN": null, "Class": "", "Hand": "", "Active": true, "Nationality": "US"}
+    ]
   }
 }
+```[cite: 6, 7, 8, 9, 10, 11, 12, 13, 14]
+
+### How to Replace It on GitHub
+1. Open **`[github.com/andrecrodeia-lgtm/tennis-recruit-scout/blob/main/team_library.json](https://github.com/andrecrodeia-lgtm/tennis-recruit-scout/blob/main/team_library.json)`**[cite: 3, 5].
+2. Click the **pencil icon** (Edit file), select all (`Cmd + A`), paste the JSON above, and commit directly to `main`.
+3. In your Streamlit app, open **Team Library** and click **Reload team_library.json from Disk** (or reboot the app from **Manage app** if needed)[cite: 2].
